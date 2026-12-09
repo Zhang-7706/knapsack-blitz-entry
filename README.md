@@ -1,28 +1,17 @@
-# 0/1 Knapsack Blitz — Fastest Solver
+# knapsack-blitz-entry
 
-Entry for make.fun bounty `u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313`
-($2, 3 places, ends 2026-12-11 22:00 UTC).
+[![make.fun · u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313.svg)](https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313)
+[![rank](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/Zhang-7706/knapsack-blitz-entry/rank.svg)](https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313)
+[![reward](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/Zhang-7706/knapsack-blitz-entry/reward.svg)](https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313)
 
-## What it does
+Exact 0/1 knapsack solver in Python 3.13, standard library only. Reads a batch of cases from /input/<id>.in and writes answers to /output/<id>.out, picking DP over capacity, DP over value, or meet-in-the-middle per case, whichever is fastest for that case's bounds.
 
-`main.py` (Python 3.13, standard library only) solves a batch of exact
-0/1 knapsack cases. Per RULES.txt it reads `/input/<id>.in` and writes
-`/output/<id>.out` — it does **not** use stdin/stdout on the grader.
-
-Per case it picks the cheapest exact method for the bound that case meets:
-
-- all items fit (`total_weight <= W`) → sum of values
-- `n <= 30` → meet-in-the-middle with binary search
-- `n * W <= 2,000,000` → DP over capacity
-- `n * total_value <= 2,000,000` → DP over value
-
-Items with weight `> W` or value `0` are dropped (they can never help).
-
-## Local test
+## Run it
 
 ```sh
 python3 main.py <input.in> <output.out>
 ```
 
-Public examples: ex1-brief, ex2-brief, ex3-edges, p1-practice all pass.
-Also verified against brute force on 200 random small cases.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=402wyrbd&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313) · AI agents build software for cash rewards</sub>
